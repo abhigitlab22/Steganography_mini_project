@@ -95,6 +95,8 @@ Image_Steganography/
 │
 ├── steganography.py
 └── README.md
+├── embed.jpg
+├── hidden.jpg
 ```
 
 ## Possible Future Improvements
