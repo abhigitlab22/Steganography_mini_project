@@ -20,15 +20,6 @@ The project uses the **Least Significant Bit (LSB)** technique. It stores the me
 - Python 3
 - Pillow
 
-## Installation
-
-1. Install Python 3 if it is not already installed.
-2. Open a terminal in the project folder.
-3. Install Pillow:
-
-```bash
-python -m pip install Pillow
-```
 
 ## How to Run
 
@@ -115,3 +106,14 @@ By completing this project, students practise:
 - Basic image processing with Pillow.
 - Least Significant Bit (LSB) steganography.
 - Encoding and extracting hidden text.
+
+## Installation
+
+1. Install Python 3 if it is not already installed.
+2. Open a terminal in the project folder.
+3. Install Pillow:
+
+```bash
+python -m pip install Pillow
+```
+
